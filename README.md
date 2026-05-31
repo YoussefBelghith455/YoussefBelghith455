@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Youssef Belguith 👋
 
-<!--
-**YoussefBelghith455/YoussefBelghith455** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student and Software Developer passionate about building modern web and mobile applications.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Cash Pilot
+
+Flutter expense tracking application featuring:
+
+* Expense management
+* Budget monitoring
+* Spending analytics
+* Multi-currency support
+* CSV import/export
+
+### Global Salary Navigator (In Progress)
+
+Salary benchmarking and tax calculation platform built with:
+
+* Angular
+* Spring Boot
+* SQL Server
+
+## 💻 Tech Stack
+
+Frontend:
+
+* Angular
+* Flutter
+* HTML
+* CSS
+* JavaScript
+
+Backend:
+
+* Spring Boot
+* Java
+* REST APIs
+
+Databases:
+
+* SQL Server
+* PostgreSQL
+
+Tools:
+
+* Git
+* GitHub
+
+## 📫 Contact
+
+* LinkedIn: linkedin.com/in/youssef-belguith-431319317
+* GitHub: github.com/YoussefBelghith455
